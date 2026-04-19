@@ -1,3 +1,11 @@
+const btn=document.querySelector("#B1");
+btn.onclick = ()=>alert("Hi there");
+
+const btn2=document.querySelector("#B2");
+btn2.addEventListener("click", ()=>{
+    alert("hello there");
+})
+
 const container=document.querySelector("#container");
 
 const content=document.createElement("div");
@@ -36,3 +44,5 @@ head2.textContent="ME TOO !!";
 box.appendChild(head2);
 
 container.appendChild(box);
+
+
